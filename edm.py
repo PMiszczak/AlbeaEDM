@@ -8,6 +8,7 @@ import time
 import sys
 import os
 import signal
+import socketserver
 
 GATEWAY_IP = "10.161.140.100"
 GATEWAY_PORT = 502
@@ -42,6 +43,13 @@ def updater(context):
         context[0x00].setValues(3, 20498, [hi, lo])
         time.sleep(1)
 
+print(f"Daj mu 130 sekund")
+
+for i in range(130, 0, -1):
+    print(f"\r{i} ", end="", flush=True)
+    time.sleep(1)
+print("0")
+
 value = read_value()
 print(f"Pierwsza wartość: {value}")
 context = build_context(value)
@@ -51,6 +59,8 @@ t.start()
 
 print("Serwer nasłuchuje na 0.0.0.0:1502 … (Ctrl+C aby zatrzymać)")
 try:
+    os.system("fuser -k 1502/tcp 2>/dev/null")
+    time.sleep(1)
     StartTcpServer(context=context, address=("0.0.0.0", 1502))
 except KeyboardInterrupt:
     print("\nZatrzymywanie serwera...")
