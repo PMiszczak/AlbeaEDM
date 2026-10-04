@@ -1,0 +1,265 @@
+=== 1_1_darpin ===
+  pct_max  -> 0
+  avg_hour -> 2
+  avg_day  -> 4
+  pct_hour -> 6
+  alarm    -> 8
+
+=== id138 ===
+  pct_max  -> 10
+  avg_hour -> 12
+  avg_day  -> 14
+  pct_hour -> 16
+  alarm    -> 18
+
+=== id102 ===
+  pct_max  -> 20
+  avg_hour -> 22
+  avg_day  -> 24
+  pct_hour -> 26
+  alarm    -> 28
+
+=== id103 ===
+  pct_max  -> 30
+  avg_hour -> 32
+  avg_day  -> 34
+  pct_hour -> 36
+  alarm    -> 38
+
+=== id105 ===
+  pct_max  -> 40
+  avg_hour -> 42
+  avg_day  -> 44
+  pct_hour -> 46
+  alarm    -> 48
+
+=== id201 ===
+  pct_max  -> 50
+  avg_hour -> 52
+  avg_day  -> 54
+  pct_hour -> 56
+  alarm    -> 58
+
+=== id202 ===
+  pct_max  -> 60
+  avg_hour -> 62
+  avg_day  -> 64
+  pct_hour -> 66
+  alarm    -> 68
+
+=== id106 ===
+  pct_max  -> 70
+  avg_hour -> 72
+  avg_day  -> 74
+  pct_hour -> 76
+  alarm    -> 78
+
+=== id109 ===
+  pct_max  -> 80
+  avg_hour -> 82
+  avg_day  -> 84
+  pct_hour -> 86
+  alarm    -> 88
+
+=== id139 ===
+  pct_max  -> 90
+  avg_hour -> 92
+  avg_day  -> 94
+  pct_hour -> 96
+  alarm    -> 98
+
+=== id108 ===
+  pct_max  -> 100
+  avg_hour -> 102
+  avg_day  -> 104
+  pct_hour -> 106
+  alarm    -> 108
+
+=== id104 ===
+  pct_max  -> 110
+  avg_hour -> 112
+  avg_day  -> 114
+  pct_hour -> 116
+  alarm    -> 118
+
+=== id110 ===
+  pct_max  -> 120
+  avg_hour -> 122
+  avg_day  -> 124
+  pct_hour -> 126
+  alarm    -> 128
+
+=== id111 ===
+  pct_max  -> 130
+  avg_hour -> 132
+  avg_day  -> 134
+  pct_hour -> 136
+  alarm    -> 138
+
+=== id112 ===
+  pct_max  -> 140
+  avg_hour -> 142
+  avg_day  -> 144
+  pct_hour -> 146
+  alarm    -> 148
+
+=== id113 ===
+  pct_max  -> 150
+  avg_hour -> 152
+  avg_day  -> 154
+  pct_hour -> 156
+  alarm    -> 158
+
+=== id114 ===
+  pct_max  -> 160
+  avg_hour -> 162
+  avg_day  -> 164
+  pct_hour -> 166
+  alarm    -> 168
+
+=== 1_2 ===
+  pct_max  -> 170
+  avg_hour -> 172
+  avg_day  -> 174
+  pct_hour -> 176
+  alarm    -> 178
+
+=== 1_3 ===
+  pct_max  -> 180
+  avg_hour -> 182
+  avg_day  -> 184
+  pct_hour -> 186
+  alarm    -> 188
+
+=== 1_4 ===
+  pct_max  -> 190
+  avg_hour -> 192
+  avg_day  -> 194
+  pct_hour -> 196
+  alarm    -> 198
+
+=== 1_5 ===
+  pct_max  -> 200
+  avg_hour -> 202
+  avg_day  -> 204
+  pct_hour -> 206
+  alarm    -> 208
+
+=== 1_6 ===
+  pct_max  -> 210
+  avg_hour -> 212
+  avg_day  -> 214
+  pct_hour -> 216
+  alarm    -> 218
+
+=== 1_7 ===
+  pct_max  -> 220
+  avg_hour -> 222
+  avg_day  -> 224
+  pct_hour -> 226
+  alarm    -> 228
+
+=== 2_1 ===
+  pct_max  -> 230
+  avg_hour -> 232
+  avg_day  -> 234
+  pct_hour -> 236
+  alarm    -> 238
+
+=== 2_2 ===
+  pct_max  -> 240
+  avg_hour -> 242
+  avg_day  -> 244
+  pct_hour -> 246
+  alarm    -> 248
+
+=== 2_3 ===
+  pct_max  -> 250
+  avg_hour -> 252
+  avg_day  -> 254
+  pct_hour -> 256
+  alarm    -> 258
+
+=== 2_4 ===
+  pct_max  -> 260
+  avg_hour -> 262
+  avg_day  -> 264
+  pct_hour -> 266
+  alarm    -> 268
+
+=== 2_5 ===
+  pct_max  -> 270
+  avg_hour -> 272
+  avg_day  -> 274
+  pct_hour -> 276
+  alarm    -> 278
+
+=== 2_6 ===
+  pct_max  -> 280
+  avg_hour -> 282
+  avg_day  -> 284
+  pct_hour -> 286
+  alarm    -> 288
+
+=== id122 ===
+  pct_max  -> 290
+  avg_hour -> 292
+  avg_day  -> 294
+  pct_hour -> 296
+  alarm    -> 298
+
+=== id219 ===
+  pct_max  -> 300
+  avg_hour -> 302
+  avg_day  -> 304
+  pct_hour -> 306
+  alarm    -> 308
+
+=== id220 ===
+  pct_max  -> 310
+  avg_hour -> 312
+  avg_day  -> 314
+  pct_hour -> 316
+  alarm    -> 318
+
+=== id124 ===
+  pct_max  -> 320
+  avg_hour -> 322
+  avg_day  -> 324
+  pct_hour -> 326
+  alarm    -> 328
+
+=== id120 ===
+  pct_max  -> 330
+  avg_hour -> 332
+  avg_day  -> 334
+  pct_hour -> 336
+  alarm    -> 338
+
+=== id121 ===
+  pct_max  -> 340
+  avg_hour -> 342
+  avg_day  -> 344
+  pct_hour -> 346
+  alarm    -> 348
+
+=== id137 ===
+  pct_max  -> 350
+  avg_hour -> 352
+  avg_day  -> 354
+  pct_hour -> 356
+  alarm    -> 358
+
+=== id123 ===
+  pct_max  -> 360
+  avg_hour -> 362
+  avg_day  -> 364
+  pct_hour -> 366
+  alarm    -> 368
+
+=== id133 ===
+  pct_max  -> 370
+  avg_hour -> 372
+  avg_day  -> 374
+  pct_hour -> 376
+  alarm    -> 378
